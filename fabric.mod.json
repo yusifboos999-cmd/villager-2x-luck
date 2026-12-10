@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "villager2xluck",
+  "version": "1.0.0",
+  "name": "Villager 2X Luck",
+  "description": "2X luck for rare villager trades, enchantments, and swords/gear (1.21+)",
+  "authors": ["Taikori"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.taikori.villager2xluck.Villager2XLuckMod"
+    ]
+  },
+  "mixins": [
+    "villager2xluck.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
